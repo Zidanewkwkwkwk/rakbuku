@@ -1943,20 +1943,31 @@
         id: "dorian-gray-wilde",
         judul: "The Picture of Dorian Gray",
         penulis: "Oscar Wilde",
+        status: "Tamat",
+        rating: 4.8,
+        tanggalSelesai: "2026-12-15",
+        kutipan: "Tidak ada yang namanya pengaruh baik. Semua pengaruh itu tidak bermoral, tidak bermoral dari sudut pandang ilmiah.",
+        catatan: "Basil Hallward ialah apa yang kupikirkan tentangku. Lord Henry ialah apa yang dunia pikirkan tentangku. Dorian ialah apa yang kuinginkan.",
+        cover: "https://covers.openlibrary.org/b/id/14314700-L.jpg",
+        gradient: "linear-gradient(135deg, #0f766e, #4338ca)"
+      },
+      {
+        id: "alice-wonderland-carroll",
+        judul: "Alice in Wonderland",
+        penulis: "Lewis Carroll",
         status: "Sedang dibaca",
         rating: null,
         tanggalSelesai: null,
         kutipan: "",
-        catatan: "ekspektasiku tinggi buat buku ini",
-        cover: "https://covers.openlibrary.org/b/id/14314700-L.jpg",
-        gradient: "linear-gradient(135deg, #0f766e, #4338ca)"
+        catatan: "menjelajahi buku dengan genre anak-anak",
+        cover: "https://covers.openlibrary.org/b/id/8595954-L.jpg",
+        gradient: "linear-gradient(135deg, #0284c7, #6366f1)"
       }
     ];
 
     // 2b. WISHLIST ("Mau dibaca", terpisah dari rak utama)
     // cover boleh dikosongkan. Buku wishlist bisa dipindah ke rak lewat tombol di websitenya.
     const INITIAL_WISHLIST = [
-      { id: "wish-alice-wonderland", judul: "Alice in Wonderland", penulis: "Lewis Carroll", tahunTerbit: 1865, status: "Mau dibaca", cover: "https://covers.openlibrary.org/b/id/8595954-L.jpg", gradient: "linear-gradient(135deg, #0284c7, #6366f1)" },
       { id: "wish-alice-looking-glass", judul: "Alice Through the Looking-Glass", penulis: "Lewis Carroll", tahunTerbit: 1871, status: "Mau dibaca", cover: "https://covers.openlibrary.org/b/id/12736575-L.jpg", gradient: "linear-gradient(135deg, #7c3aed, #ec4899)" },
       { id: "wish-anna-karenina", judul: "Anna Karenina", penulis: "Leo Tolstoy", tahunTerbit: 1878, status: "Mau dibaca", cover: "https://covers.openlibrary.org/b/id/9730185-L.jpg", gradient: "linear-gradient(135deg, #be123c, #f59e0b)" },
       { id: "wish-notes-underground", judul: "Notes from Underground", penulis: "Fyodor Dostoevsky", tahunTerbit: 1864, status: "Mau dibaca", cover: "https://covers.openlibrary.org/b/id/6908257-L.jpg", gradient: "linear-gradient(135deg, #334155, #6d28d9)" },
@@ -1996,6 +2007,22 @@
         cocokUntuk: "Siapa saja yang sedang mencari arah hidup, menyukai fiksi reflektif, atau tertarik pada tema pencarian jati diri.",
         skor: { isi: 90, bahasa: 92, manfaat: 89 },
         pendapatPribadi: "Buat gw ini petualangan karakter terbaik yang pernah gw baca. Siddhartha nyobain jadi pertapa, pedagang, sampai orang yang tenggelam di nafsu, dan nggak ada satu fase pun yang kerasa sia-sia. Gw suka karena bukunya nggak nyeramahin, tapi ngajak kita ngerasain sendiri kalau jawaban itu nggak bisa dikasih orang lain. Tempo di tengah agak pelan, tapi akhirnya kerasa worth it."
+      },
+      {
+        bookId: "dorian-gray-wilde",
+        isDraft: false,
+        ringkasan: "Novel tentang Dorian Gray, pemuda rupawan yang ingin tetap muda sementara lukisan dirinya yang menua dan menanggung jejak dosanya. Di bawah pengaruh Lord Henry, ia mengejar kenikmatan sampai nuraninya sendiri tak sanggup lagi ia hadapi.",
+        ideUtama: "Keindahan dan kenikmatan yang dipisahkan dari tanggung jawab tidak menghapus akibat perbuatan; ia hanya menyembunyikannya, sementara jiwa tetap mencatat semuanya.",
+        pelajaran: [
+          "Pengaruh orang lain bisa membentuk kita diam-diam, apalagi kalau datang lewat kata-kata yang memikat.",
+          "Citra yang terlihat sempurna di luar bisa sangat berbeda dengan keadaan batin yang sebenarnya.",
+          "Lari dari nurani tidak sama dengan bebas darinya; cepat atau lambat ia menagih."
+        ],
+        kelebihan: "Dialognya tajam dan penuh epigram, bahasanya indah, dan konsep lukisannya jadi simbol yang kuat sekaligus mencekam.",
+        kekurangan: "Beberapa bagian, terutama uraian panjang soal koleksi dan kesenangan Dorian, memperlambat tempo cerita.",
+        cocokUntuk: "Pembaca yang suka fiksi klasik bernuansa gotik, filsafat estetika, dan pergulatan moral serta identitas.",
+        skor: { isi: 96, bahasa: 97, manfaat: 92 },
+        pendapatPribadi: "Yang paling nempel buat gw itu tiga tokohnya kerasa kayak tiga sisi satu orang: yang gw kira tentang diri gw, yang dunia lihat, dan yang gw pengenin. Omongan Lord Henry enak banget didengerin, dan justru di situ bahayanya, karena gw bisa ikut kebawa sebelum sadar. Ada bagian yang lambat, tapi lukisannya bikin gw terus kepikiran: kalau semua yang gw lakuin kelihatan di satu gambar, berani nggak gw liat?"
       }
     ];
 
